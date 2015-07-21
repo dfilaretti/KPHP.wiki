@@ -1,5 +1,3 @@
-# Getting started with KPHP
-
 1: Prerequisites
 --------------------------------
 
